@@ -1,0 +1,10 @@
+[
+  {"ts": 1700000000000, "bid": 99.96, "ask": 100.04, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000060000, "bid": 100.08, "ask": 100.16, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000120000, "bid": 100.2, "ask": 100.28, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000180000, "bid": 100.32, "ask": 100.4, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000240000, "bid": 100.44, "ask": 100.52, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000300000, "bid": 100.56, "ask": 100.64, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000360000, "bid": 100.68, "ask": 100.76, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001},
+  {"ts": 1700000420000, "bid": 100.8, "ask": 100.88, "bidSize": 8, "askSize": 2, "volume": 1000, "funding": 0.0001}
+]

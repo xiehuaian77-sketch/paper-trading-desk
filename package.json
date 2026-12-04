@@ -1,0 +1,27 @@
+{
+  "name": "paper-trading-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Paper-only skeleton of a 24/7 trading desk. The judge labels; code decides; no live orders.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "shadow": "tsx cli/main.ts shadow",
+    "paper": "tsx cli/main.ts paper",
+    "judge": "tsx cli/main.ts judge",
+    "report:calibration": "tsx cli/main.ts report calibration",
+    "report:daily": "tsx cli/main.ts report daily",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@typesafe-ai/sdk": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
